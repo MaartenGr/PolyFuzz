@@ -5,7 +5,6 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from typing import Tuple, List, Mapping
 from matplotlib import gridspec
-from matplotlib.cm import get_cmap
 from matplotlib.lines import Line2D
 
 
@@ -99,7 +98,7 @@ def visualize_precision_recall(matches: Mapping[str, pd.DataFrame],
     model_names = list(matches.keys())
 
     # Create layout
-    cmap = get_cmap('Accent')
+    cmap = plt.get_cmap('Accent')
     fig = plt.figure(figsize=(20, 5))
 
     if len(model_names) == 1:
